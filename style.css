@@ -1,0 +1,136 @@
+    body {
+      font-family: 'Segoe UI', Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #faf9f7;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    h1, h2 {
+      font-family: 'Georgia', serif;
+      margin-bottom: 0.5em;
+    }
+
+    h1 {
+      font-size: 2.2rem;
+      color: #4b2e2e;
+    }
+
+    h2 {
+      font-size: 1.5rem;
+      color: #3b3b3b;
+    }
+
+    p {
+      margin: 0.5em 0;
+    }
+
+    .recipe-container {
+      max-width: 1100px;
+      margin: auto;
+      padding: 20px;
+    }
+
+    .recipe-header {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      margin-bottom: 30px;
+    }
+
+    .recipe-header img {
+      border-radius: 12px;
+      margin-top: 15px;
+      max-width: 350px;
+      width: 100%;
+      height: auto;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    .recipe-description {
+      max-width: 700px;
+      font-size: 1rem;
+      color: #444;
+      margin: 15px auto;
+    }
+
+    .recipe-meta {
+      margin: 15px auto;
+    }
+
+    .recipe-info {
+      border-collapse: collapse;
+      margin: auto;
+    }
+
+    .recipe-info td {
+      padding: 12px 20px;
+      border: 1px solid #e1e1e1;
+      font-size: 0.95rem;
+      background: #fff;
+    }
+
+    .recipe-info td b {
+      display: block;
+      margin-bottom: 4px;
+      color: #4b2e2e;
+    }
+
+    .flex-container-body {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 25px;
+    }
+
+    @media (min-width: 900px) {
+      .flex-container-body {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    section {
+      background: #fff;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+    }
+
+    .ingredients-list {
+      list-style: none;
+      padding: 0;
+    }
+
+    .ingredients-list li {
+      margin: 8px 0;
+      padding-left: 25px;
+      position: relative;
+    }
+
+
+ .ingredients-list li::before {
+   content: "✔";
+   position: absolute;
+   left: 0;
+   color: #4b8a3b;
+  }
+
+    .instructions-list {
+      padding-left: 20px;
+    }
+
+    .instructions-list li {
+      margin-bottom: 12px;
+    }
+
+    .instructions-list strong {
+      color: #4b2e2e;
+    }
+
+    .recipe-footer {
+      margin-top: 40px;
+      font-size: 0.9rem;
+      color: #666;
+      text-align: center;
+    }
